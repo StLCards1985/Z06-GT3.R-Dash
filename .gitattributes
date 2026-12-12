@@ -1,0 +1,10 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.svg text eol=lf
+*.txt text eol=crlf
+assets/fonts/*.txt -text
+LICENSE text eol=lf
+*.png binary
+*.ttf binary
+*.simhubdash binary

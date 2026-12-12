@@ -1,0 +1,23 @@
+# Local references and third-party files not cleared for redistribution
+/local-only/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Credentials, logs, and temporary files
+.env
+.env.*
+*.log
+*.tmp
+*.bak
