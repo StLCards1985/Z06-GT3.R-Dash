@@ -23,6 +23,15 @@ class RepositoryTests(unittest.TestCase):
         for src in re.findall(r'<img\s+src="([^"]+)"', readme):
             self.assertTrue((ROOT / unquote(src)).is_file(), src)
 
+    def test_release_documentation_matches_version_1(self):
+        for name in ("README.md", "docs/USER_GUIDE.md", "docs/README.txt",
+                     "docs/FEATURES.TXT", "docs/CHANGELOG.TXT", "THIRD_PARTY_NOTICES.md"):
+            with self.subTest(document=name):
+                text = (ROOT / name).read_text(encoding="utf-8")
+                self.assertRegex(text, r"(?i)version[: ]+\**1\.0")
+        changelog = (ROOT / "docs" / "CHANGELOG.TXT").read_text(encoding="utf-8")
+        self.assertIn("retrospective", changelog)
+
     def test_package_preserves_fonts_previews_and_map_bindings(self):
         with zipfile.ZipFile(ROOT / "dist" / "Corvette Z06 GT3R Dash.simhubdash") as archive:
             prefix = "Corvette Z06 GT3R Dash/"
@@ -31,6 +40,8 @@ class RepositoryTests(unittest.TestCase):
             metadata = json.loads(archive.read(base + ".metadata"))
             self.assertEqual(dashboard["Metadata"]["Title"], "Corvette Z06 GT3.R")
             self.assertEqual(metadata["Title"], "Corvette Z06 GT3.R")
+            self.assertTrue(metadata["Description"].startswith("Version 1.0. "))
+            self.assertEqual(dashboard["Metadata"]["Description"], metadata["Description"])
             for font in (ROOT / "assets" / "fonts").iterdir():
                 self.assertEqual(archive.read(prefix + "_SHFonts/" + font.name), font.read_bytes())
             maps = []

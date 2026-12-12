@@ -1,0 +1,64 @@
+Corvette Z06 GT3.R for SimHub - Features and functionality
+=========================================================
+
+Dashboard version: 1.0
+Primary platforms: Assetto Corsa and Assetto Corsa Competizione (ACC)
+
+Display and appearance
+----------------------
+- Corvette Z06 GT3.R-inspired race-display layout at 1280 x 720.
+- Race, Race Basic and Extended pages with consistent typography, colours
+  and telemetry, plus an automatic pit-limiter overlay.
+- Embedded Russo One and Chakra Petch fonts; no Python installation is
+  needed to import and use the dashboard.
+- Day and low-glare night palettes for text, boxes, icons, flags, wheel
+  lockup and pit-limiter visuals. Dimmer displays 4 by day and 1 at night.
+- Night mode follows SimHub's global toggle or a mapped Dash action A.
+  Assign only one action to a given button so they do not cancel each other.
+
+Dashboard pages
+---------------
+1. Race: gear, RPM, speed, tyre pressure and core temperature blocks, brake
+   bias, laps, last/best/predicted lap, split, fuel per lap, TC, ABS and map.
+2. Race Basic: the same core race data without the tyre blocks.
+3. Extended: race data plus brake temperatures, flags, fuel remaining,
+   estimated fuel laps and average fuel consumption.
+4. Pit Limiter overlay: automatically shown when the limiter is on, with
+   speed-dependent green/orange/red colouring and filling side bars.
+
+Telemetry and functionality
+---------------------------
+- Speed, temperature, pressure and fuel values and labels follow SimHub's
+  selected units without a rebuild or dashboard reload.
+- Tyre pressure, core temperature and brake temperature colour bands retain
+  their physical thresholds regardless of the selected display units.
+- Wheel-lockup indicators use AC/ACC raw telemetry while braking. Front
+  wheel locks illuminate red upper quadrants and rear locks orange lower
+  quadrants, separated by wheel.
+- TC2/Yaw, wiper mode and headlights/flash use per-sim raw fields where
+  available for ACC, AC EVO, Le Mans Ultimate, iRacing and AC with CSP.
+- In AC, the optional UDP connector reads CSP fuel maps through
+  LegacyDataExtension or FuelExtension. Displayed maps are High = 3,
+  Balanced = 2 and Low = 1. Standard SimHub EngineMap remains a fallback.
+- Page navigation uses normal SimHub next/previous-screen controls.
+  This dashboard displays telemetry; it does not send game control inputs.
+
+Setup and limitations
+---------------------
+- Import dist\Corvette Z06 GT3R Dash.simhubdash into SimHub on Windows.
+  If fonts do not load, install the bundled fonts and restart SimHub.
+- The AC map feature requires a compatible car, CSP and the complete
+  separately obtained SimHubUDPConnector app/plugin. Neither the DLL nor
+  the standalone Lua script is distributed by this repository.
+- Multi, Func A/B, Launch, A/c, Fans and defrost are static display elements.
+  Shift and TC hardware LEDs are not drawn on screen.
+- Unsupported raw telemetry falls back as described in USER_GUIDE.md.
+  In iRacing, wipers are a control-based 1/0 indication, not speed; lights
+  indicate flash only, not steady headlights. LMU Yaw shows TC Cut.
+- Split and fuel-consumption data require appropriate lap history.
+- Prior simulated-AC checks exercised SimHub import and the web viewer;
+  offline formula checks are not live-game or physical-display certification.
+  No live ACC, AC EVO, LMU or iRacing validation is claimed.
+
+See USER_GUIDE.md or README.txt for detailed setup, mappings, sources,
+thresholds, previews and validation limits. See CHANGELOG.TXT for history.

@@ -6,6 +6,8 @@
 
 <h1 align="center">Corvette Z06 GT3.R Dash</h1>
 
+<p align="center"><strong>Dashboard version: 1.0</strong></p>
+
 <p align="center">
   A 1280 x 720 race dashboard for SimHub, featuring three telemetry pages,
   an automatic pit-limiter overlay, low-glare night mode, and live unit selection.
@@ -16,6 +18,10 @@
 An independent, community-built dashboard inspired by the Corvette Z06 GT3.R
 race display. Designed primarily for Assetto Corsa and Assetto Corsa Competizione,
 with additional per-sim telemetry bindings where available.
+
+See the [features and functionality guide](docs/FEATURES.TXT) and
+[changelog](docs/CHANGELOG.TXT) for the completed 1.0 release and reconstructed
+pre-1.0 development milestones.
 
 ## Download and install
 
@@ -54,6 +60,8 @@ docs/
   previews/              Day/night dashboard sample images
   USER_GUIDE.md          Full setup and telemetry documentation
   README.txt             Windows/macOS-friendly plain-text guide
+  FEATURES.TXT           Version 1.0 features and functionality
+  CHANGELOG.TXT          Version 1.0 and retrospective pre-release history
 src/
   build_dash.py          Dashboard and preview generator
 tests/

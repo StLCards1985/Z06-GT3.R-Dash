@@ -1,0 +1,70 @@
+Corvette Z06 GT3.R for SimHub - Changelog
+=========================================
+
+Current dashboard version: 1.0
+
+Earlier development builds were not formally numbered. The v0.x labels
+below are retrospective milestones assigned to the documented work in
+chronological order, not claims that separate numbered releases were shipped.
+Existing Git commit subjects are historical records and have not been rewritten.
+
+Version 1.0 - Completed dashboard
+--------------------------------
+- Designated the completed dashboard as version 1.0 in the repository
+  documentation, user guides, notices and SimHub package description.
+- Added this reconstructed changelog and a features/functionality guide,
+  following the S10 dashboard's documentation structure.
+- Retained all existing pages, artwork, telemetry bindings and behaviour.
+
+Version 0.6 - Public repository and branding
+-------------------------------------------
+- Organized source, package, previews, fonts, documentation and tests for
+  a public GitHub repository, with an MIT license for original work and
+  separate notices for bundled fonts and external dependencies.
+- Kept vendor manuals, reference photos and the optional connector local
+  rather than redistributing them in the repository.
+- Added a README summary and sample dashboard views. Updated repository
+  naming, replaced interim branding with the owner's Gibson Sim Racing
+  logo and added "Compatible with SimHub".
+- Removed temporary GitHub upload instructions and upload archives.
+
+Version 0.5 - AC fuel-map feedback and final display naming
+-----------------------------------------------------------
+- Connected Engine Map to the existing UDP connector's CSP FuelMap and
+  FuelExtension sources, retaining standard SimHub EngineMap fallback.
+- Applied High = 3, Balanced = 2 and Low = 1 numbering to connector values.
+- Verified connector priority and numbering with formula tests and local
+  UDP packets; preserved other telemetry and the existing appearance.
+- Removed the " - Bosch Display" suffix from the name inside SimHub.
+- Refreshed documentation, previews and font guidance.
+
+Version 0.4 - TC2, wipers and headlights
+---------------------------------------
+- Replaced non-updating TC2/Yaw, wiper and headlight indications with
+  per-sim raw bindings for ACC, AC EVO, LMU, iRacing and AC with CSP.
+- Documented fallback behaviour and the restricted iRacing wiper/flash
+  indications. Verified sample formulas and simulated CSP feedback.
+
+Version 0.3 - Live unit selection and portable instructions
+-----------------------------------------------------------
+- Initially adopted requested Celsius, litres and MPH display units.
+- Superseded those fixed settings with live SimHub unit selection for
+  speed, temperature, pressure and fuel, including changing labels.
+- Kept colour thresholds consistent across units and verified formulas
+  against SimHub's unit handling.
+- Added a plain-text README and synchronized it with the Markdown guide.
+
+Version 0.2 - Night mode and SimHub validation
+---------------------------------------------
+- Added low-glare palettes and mapped global/local night-mode controls.
+- Tested import, embedded fonts, paging, telemetry, flags, limiter and
+  wheel-lockup visuals in SimHub with simulated Assetto Corsa telemetry.
+- Improved chequered-flag readability with a dark plate inside its border.
+- Added day/night previews and recorded testing limits.
+
+Version 0.1 - Initial dashboard
+--------------------------------
+- Built the first Corvette Z06 GT3.R-inspired SimHub package from the
+  user prompt, reference photograph and race-display manual.
+- Created Race, Race Basic and Extended pages, pit-limiter and wheel-lockup
+  visuals, telemetry bindings, embedded fonts and sample previews.

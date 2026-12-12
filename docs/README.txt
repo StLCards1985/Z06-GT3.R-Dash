@@ -2,6 +2,10 @@
  CORVETTE Z06 GT3.R (SimHub dashboard)
 ==============================================================================
 
+Dashboard version: 1.0
+See FEATURES.TXT for features and functionality and CHANGELOG.TXT for the
+completed 1.0 release and retrospective pre-release history.
+
 A replica of the race display in the Chevrolet Corvette Z06 GT3.R,
 built for SimHub and Assetto Corsa / Assetto Corsa Competizione at
 1280 x 720.
@@ -17,6 +21,8 @@ Package contents:
   assets/flaming_gsr_transparent.png Project owner's logo
   docs/previews/                     PNG preview of every page
   docs/USER_GUIDE.md                  Full Markdown user guide
+  docs/FEATURES.TXT                   Version 1.0 features and functionality
+  docs/CHANGELOG.TXT                  Version 1.0 and pre-release history
   tests/                             Offline repository validation
   LICENSE                            MIT license for original project work
   THIRD_PARTY_NOTICES.md              Font and external software notices
@@ -46,7 +52,7 @@ Vendor manuals and reference photographs are not part of the public repo.
 
 ASSETTO CORSA ENGINE MAP (EXTENDED CONTROLS)
 
-The Map box now reads CSP's fuel/engine map through the external UDP
+The Map box reads CSP's fuel/engine map through the external UDP
 connector. On the racing PC:
 
  1. Download the plugin from the upstream releases:
@@ -166,11 +172,15 @@ flips the mode):
  2. THIS DASH ONLY
     In Dash Studio, open the dash's settings or the device that shows it,
     and map "Dash action A" (Trigger dash action A) to your button. This
-    only affects this dash and resets to day when the dash is reloaded.
+    only affects this dash. Reloading clears the local override, returning
+    to the current global day/night mode.
 
 Night mode is on when exactly one of the two is active, so either button
 returns the dash to day. Night previews are the "(night)" images in the
 "docs/previews" folder.
+
+Assign only one action to a given physical button; assigning both would
+toggle twice and cancel the change.
 
 
 ------------------------------------------------------------------------------
@@ -335,7 +345,7 @@ images in "docs/previews". Re-import the dash to use the new version.
  8. TESTING
 ------------------------------------------------------------------------------
 
-The dash was tested in SimHub 9.13.7 against simulated Assetto Corsa
+During pre-1.0 development, the dash was tested in SimHub 9.13.7 against simulated Assetto Corsa
 telemetry, viewed in SimHub's web dash viewer (http://localhost:8888/Dash).
 These were checked live:
 
@@ -381,7 +391,8 @@ These were checked live:
 
 End-to-end latency from telemetry change to screen was about 50 ms. Testing
 found one issue: the chequered-flag text was hard to read on the
-chequerboard. It now sits on a dark plate inside a chequered border.
+chequerboard. Version 0.2 added a dark plate inside a chequered border;
+version 1.0 retains that readability fix.
 
 
 ------------------------------------------------------------------------------

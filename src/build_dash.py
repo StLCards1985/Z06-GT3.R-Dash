@@ -30,7 +30,7 @@ DIST_DIR = os.path.join(HERE, "dist")
 DASH_NAME = "Corvette Z06 GT3R Dash"
 TITLE = "Corvette Z06 GT3.R"
 AUTHOR = "GibsonITSolutions"
-DESCRIPTION = ("Replica of the race display in the Chevrolet Corvette Z06 GT3.R. "
+DESCRIPTION = ("Version 1.0. Replica of the race display in the Chevrolet Corvette Z06 GT3.R. "
                "Pages: Race, Race Basic, Extended (brake temps, flags, fuel) and an automatic pit-limiter overlay "
                "with wheel-lockup quadrants. Low-glare night palette: map a button to SimHub's 'Toggle day/night "
                "brightness mode' or to this dash's 'Dash action A'. Designed for Assetto Corsa / ACC at 1280x720.")

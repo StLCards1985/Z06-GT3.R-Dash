@@ -1,5 +1,7 @@
 # Third-party notices
 
+Applies to Corvette Z06 GT3.R dashboard version **1.0**.
+
 The MIT license covers original project work only. It does not grant rights
 to third-party fonts, software, trademarks, reference manuals, or photographs.
 
