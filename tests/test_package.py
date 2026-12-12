@@ -19,7 +19,9 @@ class RepositoryTests(unittest.TestCase):
                 if "://" not in target and not target.startswith("#"):
                     target = target.split("#", 1)[0]
                     self.assertTrue((document.parent / unquote(target)).exists(), target)
-        self.assertTrue((ROOT / "assets" / "project-logo.svg").is_file())
+        readme = (ROOT / "README.md").read_text(encoding="utf-8")
+        for src in re.findall(r'<img\s+src="([^"]+)"', readme):
+            self.assertTrue((ROOT / unquote(src)).is_file(), src)
 
     def test_package_preserves_fonts_previews_and_map_bindings(self):
         with zipfile.ZipFile(ROOT / "dist" / "Corvette Z06 GT3R Dash.simhubdash") as archive:

@@ -31,4 +31,5 @@ embedded in the SimHub package with the fonts.
 The display layout was informed by the iRacing Corvette Z06 GT3.R user manual.
 The manual and reference photograph are not included in the public repository.
 Corvette, Chevrolet, SimHub, and iRacing names remain their owners' property.
-The original project logo does not use their official logo artwork.
+The project owner's logo is not covered by the MIT license and does not
+use their official logo artwork.

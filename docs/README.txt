@@ -14,7 +14,7 @@ Package contents:
   dist/                              Ready-to-import .simhubdash package
   src/build_dash.py                  Dashboard and preview generator
   assets/fonts/                      Fonts and original SIL OFL notices
-  assets/project-logo.svg            Original project artwork
+  assets/flaming_gsr_transparent.png Project owner's logo
   docs/previews/                     PNG preview of every page
   docs/USER_GUIDE.md                  Full Markdown user guide
   tests/                             Offline repository validation

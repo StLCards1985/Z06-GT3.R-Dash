@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="assets/project-logo.svg" alt="Z06 GT3.R Dash project logo" width="520">
+  <img src="assets/flaming_gsr_transparent.png" alt="Flaming GSR logo" width="520">
+  <br>
+  <strong>Compatible with SimHub</strong>
 </p>
 
 <h1 align="center">Corvette Z06 GT3.R Dash</h1>
@@ -46,7 +48,7 @@ See [all previews](docs/previews) and [known limitations](docs/USER_GUIDE.md#not
 ```text
 assets/
   fonts/                 Fonts and original SIL OFL notices
-  project-logo.svg       Original project artwork
+  flaming_gsr_transparent.png  Project owner's logo
 dist/                    Ready-to-import SimHub package
 docs/
   previews/              Day/night dashboard sample images
@@ -78,13 +80,14 @@ testing; offline checks do not certify real in-game behavior.
 
 ## License and credits
 
-Original project code, artwork, documentation, and dashboard work are licensed
+Original project code, dashboard artwork, and documentation are licensed
 under [MIT](LICENSE). Bundled fonts retain their **SIL Open Font License 1.1**;
 see [third-party notices](THIRD_PARTY_NOTICES.md).
 
 The optional [SimHubUDPConnector](https://github.com/Dasde/SimHubUDPConnector)
 is downloaded separately and is not relicensed or redistributed by this repo.
 
-The logo is original project artwork, not an official SimHub or Corvette logo.
+The project owner's logo is not covered by the MIT license and is not an
+official SimHub or Corvette logo.
 This project is not affiliated with or endorsed by Chevrolet, General Motors,
 SimHub, or iRacing. Product names and trademarks belong to their owners.
