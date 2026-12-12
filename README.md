@@ -1,7 +1,7 @@
 <p align="center">
   <img src="assets/flaming_gsr_transparent.png" alt="Flaming GSR logo" width="520">
   <br>
-  <strong>Compatible with SimHub</strong>
+  <strong><a href="https://www.simhubdash.com/">Compatible with SimHub</a></strong>
 </p>
 
 <h1 align="center">Corvette Z06 GT3.R Dash</h1>
