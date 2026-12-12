@@ -15,6 +15,9 @@ Version 1.0 - Completed dashboard
 - Added this reconstructed changelog and a features/functionality guide,
   following the S10 dashboard's documentation structure.
 - Retained all existing pages, artwork, telemetry bindings and behaviour.
+- Expanded the README with Screens, GRID Porsche layout, Night mode, Live
+  data, Assetto Corsa Extended Controls / UDP connector and Previews
+  sections, and added GRID Porsche 1920x720 day and night previews.
 
 Version 0.6 - Public repository and branding
 -------------------------------------------

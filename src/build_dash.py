@@ -1122,6 +1122,16 @@ def png_bytes(im):
     return buf.getvalue()
 
 
+def save_grid_previews():
+    """Centre the 1280x720 Race previews on the GRID Porsche 1920x720 panel without stretching."""
+    for src, dst in (("Race.png", "GRID Porsche 1920x720.png"),
+                     ("Race (night).png", "GRID Porsche 1920x720 (night).png")):
+        panel = Image.new("RGB", (1920, 720), (0, 0, 0))
+        with Image.open(os.path.join(PREVIEW_DIR, src)) as dash:
+            panel.paste(dash.convert("RGB"), ((1920 - dash.width) // 2, 0))
+        panel.save(os.path.join(PREVIEW_DIR, dst))
+
+
 def main():
     live = build_screens(lambda n: SAMPLE_PIT if n == "Pit Limiter" else SAMPLE_LIVE)
     ref = build_screens(lambda n: SAMPLE_PIT if n == "Pit Limiter" else SAMPLE_REF)
@@ -1140,6 +1150,7 @@ def main():
         render_screen(scr["Items"]).convert("RGB").save(os.path.join(PREVIEW_DIR, f"{scr['Name']} (night).png"))
     render_screen(build_screens(lambda n: SAMPLE_LOCK, night=True)[0]["Items"]).convert("RGB").save(
         os.path.join(PREVIEW_DIR, "Race (lockup demo, night).png"))
+    save_grid_previews()
 
     screens = strip_preview(ref)
     used = set()

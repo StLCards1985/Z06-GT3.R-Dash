@@ -61,7 +61,7 @@ class RepositoryTests(unittest.TestCase):
                 self.assertIn("[UDPConnectorDataPlugin.FuelExt_fuelMap] + 1", formula)
             with zipfile.ZipFile(io.BytesIO(archive.read(base + ".ressources"))) as resources:
                 self.assertEqual(len(resources.namelist()), len(dashboard["Images"]))
-            self.assertEqual(len(list((ROOT / "docs" / "previews").glob("*.png"))), 11)
+            self.assertEqual(len(list((ROOT / "docs" / "previews").glob("*.png"))), 13)
 
 
 if __name__ == "__main__":

@@ -43,8 +43,9 @@ Vendor manuals and reference photographs are not part of the public repo.
     install the files in "assets/fonts" in Windows (right-click >
     Install for all users) and restart SimHub.
 
- 3. Open the dash on your display. On the GRID 1920x720 screen it is shown
-    at 1280x720 and scaled by SimHub.
+ 3. Open the dash on your display. On the GRID 1920x720 screen, show it
+    as a centered 1280x720 region (or fit with the aspect ratio
+    preserved), leaving 320 black pixels on each side. Do not stretch it.
 
  4. In Dash Studio > Settings (or the device settings), map "Next screen"
     and "Previous screen" to wheel buttons so you can change pages while
